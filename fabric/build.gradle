@@ -36,10 +36,11 @@ repositories {
     maven { url = "https://maven.cafeteria.dev/releases" } // Fake Player API
     maven { url = "https://maven.jamieswhiteshirt.com/libs-release" } // Reach Entity Attributes
     maven { url = "https://jitpack.io/" }
-    maven {
-        name = "Fuzs Mod Resources"
-        url = "https://raw.githubusercontent.com/Fuzss/modresources/main/maven/"
-    } // Forge Config API Port
+    flatDir { dirs "libs" }
+//    maven {
+//        name = "Fuzs Mod Resources"
+//        url = "https://raw.githubusercontent.com/Fuzss/modresources/main/maven/"
+//    } // Forge Config API Port
 }
 
 dependencies {
